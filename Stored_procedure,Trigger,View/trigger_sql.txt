@@ -1,0 +1,6 @@
+DELIMITER $$
+CREATE TRIGGER `add_manufacturer` AFTER DELETE ON `manufacturer` FOR EACH ROW
+BEGIN
+DELETE FROM product WHERE manufacturer_id = old.id;
+END $$
+DELIMITER ;

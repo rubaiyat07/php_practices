@@ -1,0 +1,1 @@
+CREATE DEFINER=`root`@`localhost` PROCEDURE `add_manufacturer`(IN `name` VARCHAR(50), IN `contact` VARCHAR(20)) NOT DETERMINISTIC CONTAINS SQL SQL SECURITY DEFINER BEGIN insert into manufacturer(name,contact)VALUES(name,contact); END

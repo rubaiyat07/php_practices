@@ -1,0 +1,6 @@
+101=Kamal=45
+102=Javed=68
+103=Jalal=42
+104=Himel=72
+105=Sagor=38
+106=Rebeca=70
